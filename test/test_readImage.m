@@ -2,7 +2,7 @@ pdspro_install()
 
 %% Read browse image
 
-filename = 'data/images/pds3/browse/FC21A0032652_15013202220F1L.JPG';
+filename = 'data\images\pds3\dawn\fc\DWNCAFC2_1A\BROWSE\20141226_APPROACH\20150415_OPNAV_007\FC21A0034489_15105065218F1G.JPG';
 filepath = fullfile(pdspro_home, filename);
 
 [img, label] = readImage(filepath);
@@ -12,7 +12,17 @@ imagesc(img)
 
 %% Read raw image
 
-filename = 'data/images/pds3/data/FC21A0032652_15013202220F1L.IMG';
+% IMG
+filename = 'data\images\pds3\dawn\fc\DWNCAFC2_1A\DATA\IMG\20141226_APPROACH\20150415_OPNAV_007\FC21A0034489_15105065218F1G.IMG';
+filepath = fullfile(pdspro_home, filename);
+
+[img, label] = readImage(filepath);
+
+figure()
+imagesc(img)
+
+% FITS
+filename = 'data\images\pds3\dawn\fc\DWNCAFC2_1A\DATA\FITS\20141226_APPROACH\20150415_OPNAV_007\FC21A0034489_15105065218F1G.FIT';
 filepath = fullfile(pdspro_home, filename);
 
 [img, label] = readImage(filepath);
