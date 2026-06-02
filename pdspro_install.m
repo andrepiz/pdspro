@@ -1,8 +1,6 @@
 %% PDSPRO INSTALLATION %%
 
 % MATLAB environment
-clear
-close all
 
 if ispc
     
